@@ -1,0 +1,28 @@
+#####
+
+5C2 = 10
+
+#...#
+#..#.
+#.#..
+##...
+.#..#
+.#.#.
+.##..
+..#.#
+..##.
+...##
+
+Not actually a function of choice, but bitwise
+
+#####
+..... = 0
+
+#####
+#..## = 3
+
+#.###
+##.## = 3
+
+this could pick up rectangles!! we need to eliminate them through skipping
+
