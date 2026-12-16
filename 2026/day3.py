@@ -36,6 +36,33 @@ for i in range(len(lines)):
                     squares += 1
         rectangles += choice(bitwise, 2)
 
-print(squares)
+rotate_squares = 0
+
+# Four Points
+#(i, j)
+#(j, max-i)
+#(max-j, i)
+#(max-i, max-j)
+
+for i in range(len(lines)):
+    for j in range(i, len(lines) - i):
+        m = len(lines) - i - 1
+        if j == i or j == m:
+            pass
+        else:
+            one = lines[i][j] == "#"
+            two = lines[j][m - i] == "#"
+            three = lines[m - j][i] == "#"
+            four = lines[m-i][m-j] == "#"
+            if one and two and three and four:
+                rotate_squares += 1
+        #elif lines[i][j] == "#" and lines[j][m - i] == "#" and lines[m - j][i] == "#" and lines[m-i][m-j] == "#":
+        #    rotate_squares += 1
+
+print("Squares: ", squares)
+print("Rotate Squares: ", rotate_squares)
+print("Total: ", squares + rotate_squares)
+
+
 
 

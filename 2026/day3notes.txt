@@ -26,3 +26,39 @@ Not actually a function of choice, but bitwise
 
 this could pick up rectangles!! we need to eliminate them through skipping
 
+rotations
+
+ignore when k = 0 or len, as this is a corner we already factor
+if all ijk are equal, we hit the center
+if all ijk make a square of 4, we already accounted this square
+
+rotation only has one possibility
+if we hit all possibilities, we only need to add to our function
+
+
+i, j = 0
+0,0 (i, j)
+0,4 (j, max-i)
+4,0 (max-j, i)
+4,4 (max-i, max-j)
+
+i= 0, j = 1
+0,1 (0, 1)
+1,4 (1, 4-0)
+3,0 (4-1, i)
+4,3 (4-0, 4-1)
+
+this needs to converge to the middle or it repeats
+iterate from i to i, j
+
+i = 0, j = 2
+0,2
+2,4
+2,0
+4,2
+
+i=0, j=4, max=6
+0,4
+4,6
+2,0
+6,2
